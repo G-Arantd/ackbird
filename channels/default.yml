@@ -1,0 +1,25 @@
+name: default
+enabled: true
+
+allowed_methods:
+  - POST
+
+response:
+  status_code: 200
+  headers:
+    Content-Type: application/json
+  body: '{"received":true}'
+
+limits:
+  max_body_size: 1MB
+  read_timeout: 5s
+
+capture:
+  headers:
+    - "*"
+  redact:
+    - Authorization
+    - Cookie
+    - Set-Cookie
+    - Proxy-Authorization
+  query_params: true
