@@ -1,1 +1,44 @@
+# Go build, binaries, tests and profiling
+/ackbird
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.html
+*.prof
+*.pprof
+go.work
+go.work.sum
+
+# Runtime data, SQLite and sockets
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sock
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local development and project conventions
 .notes/
+.example/
+.docker-dev-*/
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
